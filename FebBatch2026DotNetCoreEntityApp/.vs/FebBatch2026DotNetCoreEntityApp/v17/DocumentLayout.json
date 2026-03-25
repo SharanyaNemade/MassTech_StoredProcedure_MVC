@@ -1,0 +1,228 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\finan\\source\\repos\\FebBatch2026DotNetCoreEntityApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1308A120-52B6-4E4B-8B23-36DFEFB34CDA}|FebBatch2026DotNetCoreEntityApp\\FebBatch2026DotNetCoreEntityApp.csproj|c:\\users\\finan\\source\\repos\\febbatch2026dotnetcoreentityapp\\febbatch2026dotnetcoreentityapp\\controllers\\emphandlercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1308A120-52B6-4E4B-8B23-36DFEFB34CDA}|FebBatch2026DotNetCoreEntityApp\\FebBatch2026DotNetCoreEntityApp.csproj|solutionrelative:febbatch2026dotnetcoreentityapp\\controllers\\emphandlercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1308A120-52B6-4E4B-8B23-36DFEFB34CDA}|FebBatch2026DotNetCoreEntityApp\\FebBatch2026DotNetCoreEntityApp.csproj|c:\\users\\finan\\source\\repos\\febbatch2026dotnetcoreentityapp\\febbatch2026dotnetcoreentityapp\\service\\empservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1308A120-52B6-4E4B-8B23-36DFEFB34CDA}|FebBatch2026DotNetCoreEntityApp\\FebBatch2026DotNetCoreEntityApp.csproj|solutionrelative:febbatch2026dotnetcoreentityapp\\service\\empservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1308A120-52B6-4E4B-8B23-36DFEFB34CDA}|FebBatch2026DotNetCoreEntityApp\\FebBatch2026DotNetCoreEntityApp.csproj|c:\\users\\finan\\source\\repos\\febbatch2026dotnetcoreentityapp\\febbatch2026dotnetcoreentityapp\\views\\emphandler\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1308A120-52B6-4E4B-8B23-36DFEFB34CDA}|FebBatch2026DotNetCoreEntityApp\\FebBatch2026DotNetCoreEntityApp.csproj|solutionrelative:febbatch2026dotnetcoreentityapp\\views\\emphandler\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1308A120-52B6-4E4B-8B23-36DFEFB34CDA}|FebBatch2026DotNetCoreEntityApp\\FebBatch2026DotNetCoreEntityApp.csproj|c:\\users\\finan\\source\\repos\\febbatch2026dotnetcoreentityapp\\febbatch2026dotnetcoreentityapp\\views\\emphandler\\addnewemp.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1308A120-52B6-4E4B-8B23-36DFEFB34CDA}|FebBatch2026DotNetCoreEntityApp\\FebBatch2026DotNetCoreEntityApp.csproj|solutionrelative:febbatch2026dotnetcoreentityapp\\views\\emphandler\\addnewemp.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1308A120-52B6-4E4B-8B23-36DFEFB34CDA}|FebBatch2026DotNetCoreEntityApp\\FebBatch2026DotNetCoreEntityApp.csproj|c:\\users\\finan\\source\\repos\\febbatch2026dotnetcoreentityapp\\febbatch2026dotnetcoreentityapp\\repository\\iempservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1308A120-52B6-4E4B-8B23-36DFEFB34CDA}|FebBatch2026DotNetCoreEntityApp\\FebBatch2026DotNetCoreEntityApp.csproj|solutionrelative:febbatch2026dotnetcoreentityapp\\repository\\iempservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1308A120-52B6-4E4B-8B23-36DFEFB34CDA}|FebBatch2026DotNetCoreEntityApp\\FebBatch2026DotNetCoreEntityApp.csproj|c:\\users\\finan\\source\\repos\\febbatch2026dotnetcoreentityapp\\febbatch2026dotnetcoreentityapp\\models\\manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1308A120-52B6-4E4B-8B23-36DFEFB34CDA}|FebBatch2026DotNetCoreEntityApp\\FebBatch2026DotNetCoreEntityApp.csproj|solutionrelative:febbatch2026dotnetcoreentityapp\\models\\manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1308A120-52B6-4E4B-8B23-36DFEFB34CDA}|FebBatch2026DotNetCoreEntityApp\\FebBatch2026DotNetCoreEntityApp.csproj|c:\\users\\finan\\source\\repos\\febbatch2026dotnetcoreentityapp\\febbatch2026dotnetcoreentityapp\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1308A120-52B6-4E4B-8B23-36DFEFB34CDA}|FebBatch2026DotNetCoreEntityApp\\FebBatch2026DotNetCoreEntityApp.csproj|solutionrelative:febbatch2026dotnetcoreentityapp\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1308A120-52B6-4E4B-8B23-36DFEFB34CDA}|FebBatch2026DotNetCoreEntityApp\\FebBatch2026DotNetCoreEntityApp.csproj|c:\\users\\finan\\source\\repos\\febbatch2026dotnetcoreentityapp\\febbatch2026dotnetcoreentityapp\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1308A120-52B6-4E4B-8B23-36DFEFB34CDA}|FebBatch2026DotNetCoreEntityApp\\FebBatch2026DotNetCoreEntityApp.csproj|solutionrelative:febbatch2026dotnetcoreentityapp\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1308A120-52B6-4E4B-8B23-36DFEFB34CDA}|FebBatch2026DotNetCoreEntityApp\\FebBatch2026DotNetCoreEntityApp.csproj|c:\\users\\finan\\source\\repos\\febbatch2026dotnetcoreentityapp\\febbatch2026dotnetcoreentityapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1308A120-52B6-4E4B-8B23-36DFEFB34CDA}|FebBatch2026DotNetCoreEntityApp\\FebBatch2026DotNetCoreEntityApp.csproj|solutionrelative:febbatch2026dotnetcoreentityapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1308A120-52B6-4E4B-8B23-36DFEFB34CDA}|FebBatch2026DotNetCoreEntityApp\\FebBatch2026DotNetCoreEntityApp.csproj|c:\\users\\finan\\source\\repos\\febbatch2026dotnetcoreentityapp\\febbatch2026dotnetcoreentityapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1308A120-52B6-4E4B-8B23-36DFEFB34CDA}|FebBatch2026DotNetCoreEntityApp\\FebBatch2026DotNetCoreEntityApp.csproj|solutionrelative:febbatch2026dotnetcoreentityapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 173,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e506b91c-c606-466a-90a9-123d1d1e12b3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmpHandlerController.cs",
+              "DocumentMoniker": "C:\\Users\\finan\\source\\repos\\FebBatch2026DotNetCoreEntityApp\\FebBatch2026DotNetCoreEntityApp\\Controllers\\EmpHandlerController.cs",
+              "RelativeDocumentMoniker": "FebBatch2026DotNetCoreEntityApp\\Controllers\\EmpHandlerController.cs",
+              "ToolTip": "C:\\Users\\finan\\source\\repos\\FebBatch2026DotNetCoreEntityApp\\FebBatch2026DotNetCoreEntityApp\\Controllers\\EmpHandlerController.cs",
+              "RelativeToolTip": "FebBatch2026DotNetCoreEntityApp\\Controllers\\EmpHandlerController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwBgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T06:00:22.555Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\finan\\source\\repos\\FebBatch2026DotNetCoreEntityApp\\FebBatch2026DotNetCoreEntityApp\\Views\\EmpHandler\\Index.cshtml",
+              "RelativeDocumentMoniker": "FebBatch2026DotNetCoreEntityApp\\Views\\EmpHandler\\Index.cshtml",
+              "ToolTip": "C:\\Users\\finan\\source\\repos\\FebBatch2026DotNetCoreEntityApp\\FebBatch2026DotNetCoreEntityApp\\Views\\EmpHandler\\Index.cshtml",
+              "RelativeToolTip": "FebBatch2026DotNetCoreEntityApp\\Views\\EmpHandler\\Index.cshtml",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAA0AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-13T06:04:53.1Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AddNewEmp.cshtml",
+              "DocumentMoniker": "C:\\Users\\finan\\source\\repos\\FebBatch2026DotNetCoreEntityApp\\FebBatch2026DotNetCoreEntityApp\\Views\\EmpHandler\\AddNewEmp.cshtml",
+              "RelativeDocumentMoniker": "FebBatch2026DotNetCoreEntityApp\\Views\\EmpHandler\\AddNewEmp.cshtml",
+              "ToolTip": "C:\\Users\\finan\\source\\repos\\FebBatch2026DotNetCoreEntityApp\\FebBatch2026DotNetCoreEntityApp\\Views\\EmpHandler\\AddNewEmp.cshtml",
+              "RelativeToolTip": "FebBatch2026DotNetCoreEntityApp\\Views\\EmpHandler\\AddNewEmp.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-13T06:02:00.616Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\finan\\source\\repos\\FebBatch2026DotNetCoreEntityApp\\FebBatch2026DotNetCoreEntityApp\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "FebBatch2026DotNetCoreEntityApp\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\finan\\source\\repos\\FebBatch2026DotNetCoreEntityApp\\FebBatch2026DotNetCoreEntityApp\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "FebBatch2026DotNetCoreEntityApp\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T05:16:31.369Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IEmpService.cs",
+              "DocumentMoniker": "C:\\Users\\finan\\source\\repos\\FebBatch2026DotNetCoreEntityApp\\FebBatch2026DotNetCoreEntityApp\\Repository\\IEmpService.cs",
+              "RelativeDocumentMoniker": "FebBatch2026DotNetCoreEntityApp\\Repository\\IEmpService.cs",
+              "ToolTip": "C:\\Users\\finan\\source\\repos\\FebBatch2026DotNetCoreEntityApp\\FebBatch2026DotNetCoreEntityApp\\Repository\\IEmpService.cs",
+              "RelativeToolTip": "FebBatch2026DotNetCoreEntityApp\\Repository\\IEmpService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T05:56:59.299Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmpService.cs",
+              "DocumentMoniker": "C:\\Users\\finan\\source\\repos\\FebBatch2026DotNetCoreEntityApp\\FebBatch2026DotNetCoreEntityApp\\Service\\EmpService.cs",
+              "RelativeDocumentMoniker": "FebBatch2026DotNetCoreEntityApp\\Service\\EmpService.cs",
+              "ToolTip": "C:\\Users\\finan\\source\\repos\\FebBatch2026DotNetCoreEntityApp\\FebBatch2026DotNetCoreEntityApp\\Service\\EmpService.cs",
+              "RelativeToolTip": "FebBatch2026DotNetCoreEntityApp\\Service\\EmpService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T05:57:14.715Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\finan\\source\\repos\\FebBatch2026DotNetCoreEntityApp\\FebBatch2026DotNetCoreEntityApp\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "FebBatch2026DotNetCoreEntityApp\\Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\finan\\source\\repos\\FebBatch2026DotNetCoreEntityApp\\FebBatch2026DotNetCoreEntityApp\\Models\\Employee.cs",
+              "RelativeToolTip": "FebBatch2026DotNetCoreEntityApp\\Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T05:19:14.167Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\finan\\source\\repos\\FebBatch2026DotNetCoreEntityApp\\FebBatch2026DotNetCoreEntityApp\\Program.cs",
+              "RelativeDocumentMoniker": "FebBatch2026DotNetCoreEntityApp\\Program.cs",
+              "ToolTip": "C:\\Users\\finan\\source\\repos\\FebBatch2026DotNetCoreEntityApp\\FebBatch2026DotNetCoreEntityApp\\Program.cs",
+              "RelativeToolTip": "FebBatch2026DotNetCoreEntityApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T05:17:29.749Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Manager.cs",
+              "DocumentMoniker": "C:\\Users\\finan\\source\\repos\\FebBatch2026DotNetCoreEntityApp\\FebBatch2026DotNetCoreEntityApp\\Models\\Manager.cs",
+              "RelativeDocumentMoniker": "FebBatch2026DotNetCoreEntityApp\\Models\\Manager.cs",
+              "ToolTip": "C:\\Users\\finan\\source\\repos\\FebBatch2026DotNetCoreEntityApp\\FebBatch2026DotNetCoreEntityApp\\Models\\Manager.cs",
+              "RelativeToolTip": "FebBatch2026DotNetCoreEntityApp\\Models\\Manager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T06:44:25.443Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\finan\\source\\repos\\FebBatch2026DotNetCoreEntityApp\\FebBatch2026DotNetCoreEntityApp\\appsettings.json",
+              "RelativeDocumentMoniker": "FebBatch2026DotNetCoreEntityApp\\appsettings.json",
+              "ToolTip": "C:\\Users\\finan\\source\\repos\\FebBatch2026DotNetCoreEntityApp\\FebBatch2026DotNetCoreEntityApp\\appsettings.json",
+              "RelativeToolTip": "FebBatch2026DotNetCoreEntityApp\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-13T05:12:04.08Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 911,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
